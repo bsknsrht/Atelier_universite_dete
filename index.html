@@ -202,11 +202,16 @@
 
   @media (max-width:880px){
     .layout{flex-direction:column}
-    .side{width:100%;flex:none;position:static;height:auto;flex-direction:row;flex-wrap:wrap;gap:4px;overflow-x:auto;padding:12px}
-    .brandlock{width:100%;margin-bottom:6px}.nav-sec{display:none}
-    .side-foot{margin:0 0 0 auto;border:none;padding:0}
-    .nstep{width:auto}.nstep .ntxt{display:none}
-    .wrap{padding:30px 22px 100px}
+    .side{width:100%;flex:none;position:static;height:auto;flex-direction:column;gap:8px;padding:10px 12px;border-right:none;border-bottom:1px solid var(--rule)}
+    .brandlock{margin:0}
+    .nav-sec{display:none}
+    #nav{display:flex;flex-direction:row;flex-wrap:nowrap;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+    .nstep{width:auto;flex:0 0 auto;padding:6px 8px}
+    .nstep .ntxt{display:none}
+    .side-foot{margin:0;border:none;padding:0}
+    .side-foot .tlabel{display:none}
+    .clockwrap{margin-top:0}
+    .wrap{padding:20px 18px 90px}
     .gq{flex-direction:column;align-items:flex-start;gap:6px}
   }
   @media print{.side,.nav,.copy{display:none!important}.screen{display:block!important;page-break-after:always}.main{display:block}}
